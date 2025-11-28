@@ -640,7 +640,7 @@ section {
 .footer {
     background-color: var(--primary-blue);
     color: var(--white);
-    padding: 2rem 0;
+    padding: 3rem 0 1.5rem;
     text-align: center;
 }
 
@@ -648,7 +648,7 @@ section {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 1rem;
+    gap: 2rem;
 }
 
 .footer-logo img {
@@ -660,6 +660,84 @@ section {
 .footer-logo p {
     font-size: 1.1rem;
     font-weight: bold;
+}
+
+/* Réseaux Sociaux */
+.footer-social {
+    width: 100%;
+}
+
+.footer-social h4 {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    color: var(--white);
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.social-link i {
+    font-size: 1.2rem;
+}
+
+.social-link:hover {
+    transform: translateY(-5px) scale(1.1);
+    border-color: var(--white);
+}
+
+/* Couleurs spécifiques pour chaque réseau social */
+.social-link.facebook:hover {
+    background-color: #1877F2;
+    box-shadow: 0 5px 15px rgba(24, 119, 242, 0.4);
+}
+
+.social-link.instagram:hover {
+    background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4);
+    box-shadow: 0 5px 15px rgba(245, 133, 41, 0.4);
+}
+
+.social-link.linkedin:hover {
+    background-color: #0A66C2;
+    box-shadow: 0 5px 15px rgba(10, 102, 194, 0.4);
+}
+
+.social-link.twitter:hover {
+    background-color: #1DA1F2;
+    box-shadow: 0 5px 15px rgba(29, 161, 242, 0.4);
+}
+
+.social-link.whatsapp:hover {
+    background-color: #25D366;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+.social-link.email:hover {
+    background-color: var(--primary-red);
+    box-shadow: 0 5px 15px rgba(227, 30, 36, 0.4);
+}
+
+.footer-text {
+    width: 100%;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .footer-text p {
