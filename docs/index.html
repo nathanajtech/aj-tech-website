@@ -1,412 +1,75 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AJ-TECH - Association des Jeunes Techniciens Haïtiens">
-    <meta name="keywords" content="AJ-TECH, technologie, Haïti, développement, innovation">
-    <meta name="author" content="AJ-TECH.JG">
-    <title>AJ-TECH | Association des Jeunes Techniciens Haïtiens</title>
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-V72TPRKFD2"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-V72TPRKFD2');
-</script>link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AJ-TECH, un écosystème numérique haïtien qui imagine des solutions utiles pour Haïti, sa diaspora et l'international.">
+  <meta name="keywords" content="AJ-TECH, Haïti, technologie, numérique, innovation, diaspora">
+  <meta name="author" content="AJ-TECH.JG">
+  <meta name="theme-color" content="#003c63">
+  <title>AJ-TECH — Écosystème numérique haïtien</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-V72TPRKFD2"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-V72TPRKFD2');</script>
 </head>
 <body>
-    <!-- Header & Navigation -->
-    <header class="header">
-        <nav class="navbar">
-            <div class="container">
-                <!-- Logo -->
-                <div class="logo">
-                    <img src="images/ajtech-logo.png" alt="AJ-TECH Logo">
-                    <span class="logo-text">AJ-TECH</span>
-                </div>
-
-                <!-- Menu Toggle (Mobile) -->
-                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-
-                <!-- Navigation Menu -->
-                <ul class="nav-menu" id="navMenu">
-                    <li><a href="#home" class="nav-link active" data-fr="Accueil" data-en="Home" data-ht="Akèy" data-es="Inicio">Accueil</a></li>
-                    <li><a href="#about" class="nav-link" data-fr="À Propos" data-en="About" data-ht="Konsènan" data-es="Acerca de">À Propos</a></li>
-                    <li><a href="#projects" class="nav-link" data-fr="Projets" data-en="Projects" data-ht="Pwojè" data-es="Proyectos">Projets</a></li>
-                    <li><a href="#contact" class="nav-link" data-fr="Contact" data-en="Contact" data-ht="Kontak" data-es="Contacto">Contact</a></li>
-                </ul>
-
-                <!-- Language Switcher -->
-                <div class="language-switcher">
-                    <button class="lang-btn active" data-lang="fr" title="Français">FR</button>
-                    <button class="lang-btn" data-lang="en" title="English">EN</button>
-                    <button class="lang-btn" data-lang="ht" title="Kreyòl">HT</button>
-                    <button class="lang-btn" data-lang="es" title="Español">ES</button>
-                </div>
-            </div>
-        </nav>
-    </header>
-
-    <!-- Main Content -->
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h1 class="hero-title" data-fr="Bienvenue chez AJ-TECH" data-en="Welcome to AJ-TECH" data-ht="Byenveni nan AJ-TECH" data-es="Bienvenido a AJ-TECH">
-                        Bienvenue chez AJ-TECH
-                    </h1>
-                    <p class="hero-subtitle" data-fr="Association des Jeunes Techniciens Haïtiens" data-en="Association of Young Haitian Technicians" data-ht="Asosyasyon Jèn Teknikyen Ayisyen" data-es="Asociación de Jóvenes Técnicos Haitianos">
-                        Association des Jeunes Techniciens Haïtiens
-                    </p>
-                    <p class="hero-description" data-fr="Innovation, Technologie et Excellence depuis 2025" data-en="Innovation, Technology and Excellence since 2025" data-ht="Inovasyon, Teknoloji ak Ekselans depi 2025" data-es="Innovación, Tecnología y Excelencia desde 2025">
-                        Innovation, Technologie et Excellence depuis 2025
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#about" class="btn btn-primary" data-fr="Découvrir" data-en="Discover" data-ht="Dekouvri" data-es="Descubrir">Découvrir</a>
-                        <a href="#contact" class="btn btn-secondary" data-fr="Nous Contacter" data-en="Contact Us" data-ht="Kontakte Nou" data-es="Contáctenos">Nous Contacter</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="about">
-            <div class="container">
-                <h2 class="section-title" data-fr="À Propos de AJ-TECH" data-en="About AJ-TECH" data-ht="Konsènan AJ-TECH" data-es="Acerca de AJ-TECH">
-                    À Propos de AJ-TECH
-                </h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <p data-fr="AJ-TECH (Association des Jeunes Techniciens Haïtiens) est un label technologique fondé en 2025, dédié à l'innovation et au développement de solutions digitales adaptées aux besoins de la communauté haïtienne et au-delà." data-en="AJ-TECH (Association of Young Haitian Technicians) is a technology label founded in 2025, dedicated to innovation and the development of digital solutions tailored to the needs of the Haitian community and beyond." data-ht="AJ-TECH (Asosyasyon Jèn Teknikyen Ayisyen) se yon etikèt teknolojik ki te kreye nan 2025, ki dedye a inovasyon ak devlopman solisyon dijital ki adapte pou bezwen kominote ayisyen an ak pi lwen toujou." data-es="AJ-TECH (Asociación de Jóvenes Técnicos Haitianos) es una marca tecnológica fundada en 2025, dedicada a la innovación y el desarrollo de soluciones digitales adaptadas a las necesidades de la comunidad haitiana y más allá.">
-                            AJ-TECH (Association des Jeunes Techniciens Haïtiens) est un label technologique fondé en 2025, dédié à l'innovation et au développement de solutions digitales adaptées aux besoins de la communauté haïtienne et au-delà.
-                        </p>
-                        <p data-fr="Notre mission est de créer des applications et services qui facilitent la vie quotidienne, favorisent l'éducation, le divertissement et le commerce en utilisant les dernières technologies." data-en="Our mission is to create applications and services that facilitate daily life, promote education, entertainment and commerce using the latest technologies." data-ht="Misyon nou se kreye aplikasyon ak sèvis ki fasilite lavi chak jou, ankouraje edikasyon, amizman ak komès lè w ap sèvi ak dènye teknoloji yo." data-es="Nuestra misión es crear aplicaciones y servicios que faciliten la vida diaria, promuevan la educación, el entretenimiento y el comercio utilizando las últimas tecnologías.">
-                            Notre mission est de créer des applications et services qui facilitent la vie quotidienne, favorisent l'éducation, le divertissement et le commerce en utilisant les dernières technologies.
-                        </p>
-                    </div>
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <i class="fas fa-calendar-alt"></i>
-                            <h3>2025</h3>
-                            <p data-fr="Année de création" data-en="Year founded" data-ht="Ane kreyasyon" data-es="Año de fundación">Année de création</p>
-                        </div>
-                        <div class="stat-item">
-                            <i class="fas fa-project-diagram"></i>
-                            <h3>13+</h3>
-                            <p data-fr="Projets en développement" data-en="Projects in development" data-ht="Pwojè an devlopman" data-es="Proyectos en desarrollo">Projets en développement</p>
-                        </div>
-                        <div class="stat-item">
-                            <i class="fas fa-lightbulb"></i>
-                            <h3>100%</h3>
-                            <p data-fr="Innovation" data-en="Innovation" data-ht="Inovasyon" data-es="Innovación">Innovation</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="projects">
-            <div class="container">
-                <h2 class="section-title" data-fr="Nos Projets Futurs" data-en="Our Future Projects" data-ht="Pwojè Futur Nou Yo" data-es="Nuestros Proyectos Futuros">
-                    Nos Projets Futurs
-                </h2>
-                <p class="section-subtitle" data-fr="Des solutions innovantes en cours de développement" data-en="Innovative solutions under development" data-ht="Solisyon inovatè ki an kou devlopman" data-es="Soluciones innovadoras en desarrollo">
-                    Des solutions innovantes en cours de développement
-                </p>
-                
-                <div class="projects-grid">
-                    <!-- AJ-Chat -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-comments"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Chat</h3>
-                        <p class="project-description" data-fr="Application de messagerie instantanée sécurisée pour la communauté" data-en="Secure instant messaging application for the community" data-ht="Aplikasyon mesaj enstan sekirize pou kominote a" data-es="Aplicación de mensajería instantánea segura para la comunidad">
-                            Application de messagerie instantanée sécurisée pour la communauté
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Commerce -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-shopping-cart"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Commerce</h3>
-                        <p class="project-description" data-fr="Plateforme e-commerce moderne pour acheter et vendre en ligne" data-en="Modern e-commerce platform to buy and sell online" data-ht="Platfòm komès elektwonik modèn pou achte ak vann sou entènèt" data-es="Plataforma de comercio electrónico moderna para comprar y vender en línea">
-                            Plateforme e-commerce moderne pour acheter et vendre en ligne
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Lite -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-mobile-alt"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Lite</h3>
-                        <p class="project-description" data-fr="Version légère et rapide de nos services pour connexions limitées" data-en="Lightweight and fast version of our services for limited connections" data-ht="Vèsyon lejè ak rapid sèvis nou yo pou koneksyon limite" data-es="Versión ligera y rápida de nuestros servicios para conexiones limitadas">
-                            Version légère et rapide de nos services pour connexions limitées
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Flix -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-film"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Flix</h3>
-                        <p class="project-description" data-fr="Plateforme de streaming vidéo avec contenu local et international" data-en="Video streaming platform with local and international content" data-ht="Platfòm streaming videyo ak kontni lokal ak entènasyonal" data-es="Plataforma de transmisión de video con contenido local e internacional">
-                            Plateforme de streaming vidéo avec contenu local et international
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Game -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-gamepad"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Game</h3>
-                        <p class="project-description" data-fr="Plateforme de jeux en ligne multijoueurs et divertissement" data-en="Online multiplayer gaming and entertainment platform" data-ht="Platfòm jwèt sou entènèt ak plizyè jwè pou amizman" data-es="Plataforma de juegos en línea multijugador y entretenimiento">
-                            Plateforme de jeux en ligne multijoueurs et divertissement
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Sound -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-music"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Sound</h3>
-                        <p class="project-description" data-fr="Service de streaming musical avec artistes locaux et internationaux" data-en="Music streaming service with local and international artists" data-ht="Sèvis streaming mizik ak atis lokal ak entènasyonal" data-es="Servicio de transmisión de música con artistas locales e internacionales">
-                            Service de streaming musical avec artistes locaux et internationaux
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-SportTV -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-futbol"></i>
-                        </div>
-                        <h3 class="project-title">AJ-SportTV</h3>
-                        <p class="project-description" data-fr="Chaîne de sports en direct et rediffusions des grands événements" data-en="Live sports channel and replays of major events" data-ht="Chèn espò an dirèk ak repwodwi gwo evènman yo" data-es="Canal de deportes en vivo y repeticiones de grandes eventos">
-                            Chaîne de sports en direct et rediffusions des grands événements
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Budgetaire -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-calculator"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Budgetaire</h3>
-                        <p class="project-description" data-fr="Outil de gestion financière personnelle et suivi des dépenses" data-en="Personal financial management and expense tracking tool" data-ht="Zouti pou jere finans pèsonèl ak suiv depans yo" data-es="Herramienta de gestión financiera personal y seguimiento de gastos">
-                            Outil de gestion financière personnelle et suivi des dépenses
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-imaginAire -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-palette"></i>
-                        </div>
-                        <h3 class="project-title">AJ-imaginAire</h3>
-                        <p class="project-description" data-fr="Studio de création artistique avec IA pour design et illustration" data-en="AI-powered artistic creation studio for design and illustration" data-ht="Estidyo kreyasyon atistik ak IA pou konsepsyon ak ilistrasyon" data-es="Estudio de creación artística con IA para diseño e ilustración">
-                            Studio de création artistique avec IA pour design et illustration
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Playsta -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-play-circle"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Playsta</h3>
-                        <p class="project-description" data-fr="Plateforme multimédia unifiée pour tous vos contenus favoris" data-en="Unified multimedia platform for all your favorite content" data-ht="Platfòm miltimedya inifye pou tout kontni ou renmen yo" data-es="Plataforma multimedia unificada para todo tu contenido favorito">
-                            Plateforme multimédia unifiée pour tous vos contenus favoris
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Edu -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Edu</h3>
-                        <p class="project-description" data-fr="Plateforme d'apprentissage en ligne avec cours et certifications" data-en="Online learning platform with courses and certifications" data-ht="Platfòm aprantisaj sou entènèt ak kou ak sètifikasyon" data-es="Plataforma de aprendizaje en línea con cursos y certificaciones">
-                            Plateforme d'apprentissage en ligne avec cours et certifications
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-Bot -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <h3 class="project-title">AJ-Bot</h3>
-                        <p class="project-description" data-fr="Assistant virtuel intelligent pour automatiser vos tâches quotidiennes" data-en="Intelligent virtual assistant to automate your daily tasks" data-ht="Asistan vityèl entelijan pou otomatize travay chak jou ou yo" data-es="Asistente virtual inteligente para automatizar tus tareas diarias">
-                            Assistant virtuel intelligent pour automatiser vos tâches quotidiennes
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-
-                    <!-- AJ-TECH.io -->
-                    <div class="project-card">
-                        <div class="project-icon">
-                            <i class="fas fa-code"></i>
-                        </div>
-                        <h3 class="project-title">AJ-TECH.io</h3>
-                        <p class="project-description" data-fr="Portail développeurs avec API et documentation technique complète" data-en="Developer portal with API and comprehensive technical documentation" data-ht="Pòtal pou devlopè ak API ak dokimantasyon teknik konplè" data-es="Portal de desarrolladores con API y documentación técnica completa">
-                            Portail développeurs avec API et documentation technique complète
-                        </p>
-                        <span class="project-status" data-fr="En développement" data-en="In development" data-ht="An devlopman" data-es="En desarrollo">En développement</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2 class="section-title" data-fr="Contactez-Nous" data-en="Contact Us" data-ht="Kontakte Nou" data-es="Contáctenos">
-                    Contactez-Nous
-                </h2>
-                
-                <div class="contact-content">
-                    <!-- Formulaire de contact -->
-                    <div class="contact-form-wrapper">
-                        <h3 data-fr="Envoyez-nous un message" data-en="Send us a message" data-ht="Voye yon mesaj" data-es="Envíanos un mensaje">Envoyez-nous un message</h3>
-                        <form class="contact-form" id="contactForm">
-                            <div class="form-group">
-                                <input type="text" id="name" name="name" required placeholder=" " data-fr="Votre nom complet" data-en="Your full name" data-ht="Non konplè ou" data-es="Tu nombre completo">
-                                <label for="name" data-fr="Nom complet" data-en="Full name" data-ht="Non konplè" data-es="Nombre completo">Nom complet</label>
-                            </div>
-                            
-                            <div class="form-group">
-                                <input type="email" id="email" name="email" required placeholder=" " data-fr="votre.email@exemple.com" data-en="your.email@example.com" data-ht="imel.ou@egzanp.com" data-es="tu.correo@ejemplo.com">
-                                <label for="email">Email</label>
-                            </div>
-                            
-                            <div class="form-group">
-                                <input type="tel" id="phone" name="phone" placeholder=" " data-fr="+509 XXXX XXXX" data-en="+509 XXXX XXXX" data-ht="+509 XXXX XXXX" data-es="+509 XXXX XXXX">
-                                <label for="phone" data-fr="Téléphone (optionnel)" data-en="Phone (optional)" data-ht="Telefòn (opsyonèl)" data-es="Teléfono (opcional)">Téléphone (optionnel)</label>
-                            </div>
-                            
-                            <div class="form-group">
-                                <select id="subject" name="subject" required>
-                                    <option value="" data-fr="Sélectionnez un sujet" data-en="Select a subject" data-ht="Chwazi yon sijè" data-es="Selecciona un asunto">Sélectionnez un sujet</option>
-                                    <option value="general" data-fr="Question générale" data-en="General question" data-ht="Kesyon jeneral" data-es="Pregunta general">Question générale</option>
-                                    <option value="project" data-fr="À propos d'un projet" data-en="About a project" data-ht="Konsènan yon pwojè" data-es="Sobre un proyecto">À propos d'un projet</option>
-                                    <option value="partnership" data-fr="Partenariat" data-en="Partnership" data-ht="Patenarya" data-es="Asociación">Partenariat</option>
-                                    <option value="support" data-fr="Support technique" data-en="Technical support" data-ht="Sipò teknik" data-es="Soporte técnico">Support technique</option>
-                                    <option value="other" data-fr="Autre" data-en="Other" data-ht="Lòt" data-es="Otro">Autre</option>
-                                </select>
-                                <label for="subject" data-fr="Sujet" data-en="Subject" data-ht="Sijè" data-es="Asunto">Sujet</label>
-                            </div>
-                            
-                            <div class="form-group">
-                                <textarea id="message" name="message" rows="5" required placeholder=" " data-fr="Écrivez votre message ici..." data-en="Write your message here..." data-ht="Ekri mesaj ou la..." data-es="Escribe tu mensaje aquí..."></textarea>
-                                <label for="message" data-fr="Message" data-en="Message" data-ht="Mesaj" data-es="Mensaje">Message</label>
-                            </div>
-                            
-                            <button type="submit" class="btn btn-primary btn-submit" data-fr="Envoyer le message" data-en="Send message" data-ht="Voye mesaj" data-es="Enviar mensaje">
-                                <i class="fas fa-paper-plane"></i> Envoyer le message
-                            </button>
-                        </form>
-                        <div class="form-message" id="formMessage"></div>
-                    </div>
-
-                    <!-- Informations de contact -->
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <i class="fas fa-user"></i>
-                            <h3 data-fr="Développeur" data-en="Developer" data-ht="Devlopè" data-es="Desarrollador">Développeur</h3>
-                            <p>AJ-TECH.JG</p>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fab fa-whatsapp"></i>
-                            <h3>WhatsApp</h3>
-                            <p><a href="https://wa.me/50937142870">+509 37142870</a></p>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <h3>Email</h3>
-                            <p><a href="mailto:ajtech1991@gmail.com">ajtech1991@gmail.com</a></p>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <h3 data-fr="Localisation" data-en="Location" data-ht="Lokalizasyon" data-es="Ubicación">Localisation</h3>
-                            <p>Haïti</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <img src="images/ajtech-logo.png" alt="AJ-TECH Logo">
-                    <p>AJ-TECH © 2025</p>
-                </div>
-                
-                <!-- Réseaux Sociaux -->
-                <div class="footer-social">
-                    <h4 data-fr="Suivez-nous" data-en="Follow us" data-ht="Swiv nou" data-es="Síguenos">Suivez-nous</h4>
-                    <div class="social-links">
-                        <a href="#" class="social-link facebook" title="Facebook" target="_blank" rel="noopener">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#" class="social-link instagram" title="Instagram" target="_blank" rel="noopener">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="social-link linkedin" title="LinkedIn" target="_blank" rel="noopener">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="#" class="social-link twitter" title="Twitter/X" target="_blank" rel="noopener">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a href="https://wa.me/50937142870" class="social-link whatsapp" title="WhatsApp" target="_blank" rel="noopener">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
-                        <a href="mailto:ajtech1991@gmail.com" class="social-link email" title="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="footer-text">
-                    <p data-fr="Tous droits réservés | Association des Jeunes Techniciens Haïtiens" data-en="All rights reserved | Association of Young Haitian Technicians" data-ht="Tout dwa rezève | Asosyasyon Jèn Teknikyen Ayisyen" data-es="Todos los derechos reservados | Asociación de Jóvenes Técnicos Haitianos">
-                        Tous droits réservés | Association des Jeunes Techniciens Haïtiens
-                    </p>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="js/main.js"></script>
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="AJ-TECH — Accueil">
+        <img src="images/ajtech-logo.png" width="52" height="52" alt="Logo AJ-TECH">
+        <span>AJ-TECH</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false"><span class="sr-only" data-i18n="menu">Ouvrir le menu</span><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+      <nav id="primary-nav" aria-label="Navigation principale">
+        <a href="#home" data-i18n="navHome">Accueil</a><a href="#about" data-i18n="navAbout">À propos</a><a href="#ecosystem" data-i18n="navProjects">Écosystème</a><a href="#services" data-i18n="navServices">Services</a><a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="language-switcher" role="group" aria-label="Choisir la langue">
+        <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button><button type="button" class="lang-btn" data-lang="ht" aria-pressed="false">HT</button><button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button><button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid"><div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow">Haïti · Diaspora · International</p>
+        <h1 id="hero-title">AJ-TECH</h1>
+        <p class="hero-lead" data-i18n="heroLead">L'écosystème numérique haïtien qui transforme les idées utiles en solutions accessibles.</p>
+        <p class="hero-text" data-i18n="heroText">Nous construisons une vision technologique pensée pour les communautés haïtiennes, ici comme ailleurs.</p>
+        <div class="button-row"><a class="button button-primary" href="#ecosystem" data-i18n="discover">Découvrir l'écosystème <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a class="button button-ghost" href="#contact" data-i18n="contactUs">Nous contacter</a></div>
+      </div><aside class="hero-panel" aria-label="AJ-TECH"><span class="panel-orbit orbit-one"></span><span class="panel-orbit orbit-two"></span><div class="hero-mark"><img src="images/ajtech-logo.png" alt="" width="160" height="160"><strong>AJ-TECH</strong><small data-i18n="heroPanel">Imaginer. Connecter. Faire grandir.</small></div></aside></div>
+    </section>
+    <section class="section intro" id="about" aria-labelledby="about-title"><div class="container">
+      <div class="section-heading"><p class="eyebrow" data-i18n="aboutEyebrow">Notre identité</p><h2 id="about-title" data-i18n="aboutTitle">Un projet technologique ancré dans son époque</h2><p data-i18n="aboutIntro">AJ-TECH est une initiative dédiée à la conception de solutions numériques adaptées aux usages, aux réalités et aux ambitions de la communauté haïtienne.</p></div>
+      <div class="purpose-grid"><article><i class="fa-solid fa-compass" aria-hidden="true"></i><h3 data-i18n="missionTitle">Notre mission</h3><p data-i18n="missionText">Concevoir des outils numériques utiles qui facilitent l'accès à l'information, à l'éducation, aux échanges et aux services.</p></article><article><i class="fa-solid fa-eye" aria-hidden="true"></i><h3 data-i18n="visionTitle">Notre vision</h3><p data-i18n="visionText">Participer à un écosystème numérique haïtien ouvert, créatif et durable, connecté au monde.</p></article><article><i class="fa-solid fa-globe" aria-hidden="true"></i><h3 data-i18n="reachTitle">Notre portée</h3><p data-i18n="reachText">Une approche pensée pour Haïti, la diaspora et les usages internationaux, sans perdre le contexte local.</p></article></div>
+    </div></section>
+    <section class="section ecosystem" id="ecosystem" aria-labelledby="ecosystem-title"><div class="container">
+      <div class="section-heading split-heading"><div><p class="eyebrow" data-i18n="ecoEyebrow">L'écosystème AJ-</p><h2 id="ecosystem-title" data-i18n="ecoTitle">Des solutions en construction</h2></div><p data-i18n="ecoIntro">Chaque initiative ci-dessous fait partie de l'écosystème AJ-TECH. Leur état d'avancement est indiqué avec transparence.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><i class="fa-solid fa-comments" aria-hidden="true"></i><div><span class="category" data-i18n="catCommunication">Communication</span><h3>AJ-Chat</h3><p data-i18n="chat">Messagerie instantanée sécurisée pensée pour la communauté.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-cart-shopping" aria-hidden="true"></i><div><span class="category" data-i18n="catCommerce">Commerce</span><h3>AJ-Commerce</h3><p data-i18n="commerce">Plateforme de commerce en ligne pour acheter et vendre.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i><div><span class="category" data-i18n="catServices">Services numériques</span><h3>AJ-Lite</h3><p data-i18n="lite">Une version légère de services numériques pour les connexions limitées.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-film" aria-hidden="true"></i><div><span class="category" data-i18n="catMedia">Médias</span><h3>AJ-Flix</h3><p data-i18n="flix">Plateforme de streaming vidéo avec contenus locaux et internationaux.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-gamepad" aria-hidden="true"></i><div><span class="category" data-i18n="catEntertainment">Divertissement</span><h3>AJ-Game</h3><p data-i18n="game">Plateforme de jeux et de divertissement en ligne.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-music" aria-hidden="true"></i><div><span class="category" data-i18n="catMedia">Médias</span><h3>AJ-Sound</h3><p data-i18n="sound">Service de streaming musical mettant en avant des artistes locaux et internationaux.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-futbol" aria-hidden="true"></i><div><span class="category" data-i18n="catMedia">Médias</span><h3>AJ-SportTV</h3><p data-i18n="sport">Une chaîne dédiée au sport en direct et en rediffusion.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-calculator" aria-hidden="true"></i><div><span class="category" data-i18n="catFinance">Finance</span><h3>AJ-Budgetaire</h3><p data-i18n="budget">Outil de gestion financière personnelle et de suivi des dépenses.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-palette" aria-hidden="true"></i><div><span class="category" data-i18n="catTechnology">Technologie</span><h3>AJ-imaginAire</h3><p data-i18n="imaginaire">Studio de création artistique assistée par IA pour le design et l'illustration.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-circle-play" aria-hidden="true"></i><div><span class="category" data-i18n="catMedia">Médias</span><h3>AJ-Playsta</h3><p data-i18n="playsta">Plateforme multimédia unifiée pour les contenus favoris.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><div><span class="category" data-i18n="catEducation">Éducation</span><h3>AJ-Edu</h3><p data-i18n="edu">Plateforme d'apprentissage en ligne avec cours et certifications.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-robot" aria-hidden="true"></i><div><span class="category" data-i18n="catTechnology">Technologie</span><h3>AJ-Bot</h3><p data-i18n="bot">Assistant virtuel intelligent pour automatiser les tâches.</p><span class="status" data-i18n="development">En développement</span></div></article>
+        <article class="project-card"><i class="fa-solid fa-code" aria-hidden="true"></i><div><span class="category" data-i18n="catTechnology">Technologie</span><h3>AJ-TECH.io</h3><p data-i18n="io">Espace numérique dédié à l'écosystème et aux services AJ-TECH.</p><span class="status" data-i18n="development">En développement</span></div></article>
+      </div>
+    </div></section>
+    <section class="section focus" aria-labelledby="focus-title"><div class="container"><div class="section-heading"><p class="eyebrow" data-i18n="focusEyebrow">Nos domaines d'intervention</p><h2 id="focus-title" data-i18n="focusTitle">Le numérique au service des usages</h2></div><div class="focus-grid"><span><i class="fa-solid fa-microchip"></i><b data-i18n="catTechnology">Technologie</b></span><span><i class="fa-solid fa-graduation-cap"></i><b data-i18n="catEducation">Éducation</b></span><span><i class="fa-solid fa-bag-shopping"></i><b data-i18n="catCommerce">Commerce</b></span><span><i class="fa-solid fa-chart-pie"></i><b data-i18n="catFinance">Finance</b></span><span><i class="fa-solid fa-comments"></i><b data-i18n="catCommunication">Communication</b></span><span><i class="fa-solid fa-wand-magic-sparkles"></i><b data-i18n="catServices">Services numériques</b></span></div></div></section>
+    <section class="section services" id="services" aria-labelledby="services-title"><div class="container service-layout"><div class="section-heading"><p class="eyebrow" data-i18n="servicesEyebrow">Nos services</p><h2 id="services-title" data-i18n="servicesTitle">Transformer une idée en solution numérique</h2><p data-i18n="servicesIntro">AJ-TECH met son savoir-faire au service de projets numériques cohérents, accessibles et orientés vers les besoins réels.</p></div><div class="service-list"><article><i class="fa-solid fa-laptop-code"></i><div><h3 data-i18n="webTitle">Développement web</h3><p data-i18n="webText">Conception de sites et d'interfaces web adaptés à tous les écrans.</p></div></article><article><i class="fa-solid fa-mobile-screen"></i><div><h3 data-i18n="mobileTitle">Développement mobile</h3><p data-i18n="mobileText">Création d'expériences mobiles pensées pour les usages du quotidien.</p></div></article><article><i class="fa-solid fa-diagram-project"></i><div><h3 data-i18n="solutionsTitle">Solutions numériques</h3><p data-i18n="solutionsText">Cadrage et conception de produits utiles, de l'idée à la structure.</p></div></article><article><i class="fa-solid fa-pen-ruler"></i><div><h3 data-i18n="uxTitle">UI / UX</h3><p data-i18n="uxText">Interfaces claires et parcours simples, centrés sur les personnes qui les utilisent.</p></div></article><article><i class="fa-solid fa-gears"></i><div><h3 data-i18n="automationTitle">Automatisation</h3><p data-i18n="automationText">Optimisation de tâches répétitives par des processus numériques appropriés.</p></div></article><article><i class="fa-solid fa-handshake"></i><div><h3 data-i18n="supportTitle">Accompagnement technologique</h3><p data-i18n="supportText">Échanges et orientation pour faire avancer un projet technologique.</p></div></article></div></div></section>
+    <section class="vision"><div class="container vision-grid"><div><p class="eyebrow" data-i18n="visionEyebrow">Regarder plus loin</p><h2 data-i18n="longVisionTitle">Faire grandir l'écosystème numérique haïtien</h2></div><p data-i18n="longVisionText">Notre ambition est de contribuer, avec patience et responsabilité, à un numérique qui ouvre des possibilités : apprendre, communiquer, créer, entreprendre et accéder à des services plus simplement.</p></div></section>
+    <section class="section contact" id="contact" aria-labelledby="contact-title"><div class="container contact-grid"><div class="contact-copy"><p class="eyebrow" data-i18n="contactEyebrow">Une idée, une question ?</p><h2 id="contact-title" data-i18n="contactTitle">Parlons de votre projet</h2><p data-i18n="contactIntro">Utilisez ce formulaire pour joindre AJ-TECH. Il prépare votre message pour WhatsApp ; aucune donnée n'est stockée par le site.</p><div class="contact-links"><a href="mailto:ajtech1991@gmail.com"><i class="fa-solid fa-envelope"></i> ajtech1991@gmail.com</a><a href="https://wa.me/50937142870" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +509 371 42870</a><span><i class="fa-solid fa-location-dot"></i> Haïti</span></div></div><form id="contactForm" novalidate><div class="form-row"><div class="field"><label for="name" data-i18n="labelName">Nom complet</label><input id="name" name="name" autocomplete="name" required></div><div class="field"><label for="email" data-i18n="labelEmail">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div></div><div class="form-row"><div class="field"><label for="phone" data-i18n="labelPhone">Téléphone <span>(optionnel)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div><div class="field"><label for="subject" data-i18n="labelSubject">Sujet</label><select id="subject" name="subject" required><option value="" data-i18n="selectSubject">Choisissez un sujet</option><option value="general" data-i18n="subjectGeneral">Question générale</option><option value="project" data-i18n="subjectProject">À propos d'un projet</option><option value="service" data-i18n="subjectService">Demande de service</option><option value="partnership" data-i18n="subjectPartnership">Partenariat</option></select></div></div><div class="field"><label for="message" data-i18n="labelMessage">Votre message</label><textarea id="message" name="message" rows="5" required></textarea></div><p class="form-message" id="formMessage" role="status" aria-live="polite"></p><button class="button button-primary" type="submit"><span data-i18n="send">Préparer le message WhatsApp</span> <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></button></form></div></section>
+    <section class="final-cta"><div class="container"><p class="eyebrow" data-i18n="finalEyebrow">AJ-TECH</p><h2 data-i18n="finalTitle">Une technologie plus proche des besoins.</h2><div class="button-row"><a class="button button-primary" href="#ecosystem" data-i18n="discover">Découvrir l'écosystème <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a><a class="button button-dark" href="#contact" data-i18n="contactUs">Nous contacter</a></div></div></section>
+  </main>
+  <footer><div class="container"><a class="brand" href="#top"><img src="images/ajtech-logo.png" width="42" height="42" alt="Logo AJ-TECH"><span>AJ-TECH</span></a><p>© <span id="year"></span> AJ-TECH. <span data-i18n="rights">Tous droits réservés.</span></p><div class="social"><a href="https://wa.me/50937142870" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i></a><a href="mailto:ajtech1991@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a></div></div></footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
